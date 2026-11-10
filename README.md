@@ -24,15 +24,19 @@ pod 'NHNCloudIAP'
 end
 ```
 
+### SPM
+```
+https://github.com/nhn/nhncloud.iap.ios.sdk.storekit1
+```
+* Add the `NHNCloudIAP` package product to your app target.
+* The package supports iOS 15.0 or later.
+
 ### Manual
 1. Download the latest release from the [releases page](https://github.com/nhn/nhncloud.iap.ios.sdk.storekit1/releases).
 2. Unzip the downloaded file.
 3. Drag and drop the `NHNCloudIAP.xcframework` into your Xcode project.
-4. In your target's "Frameworks, Libraries, and Embedded Content" section, set `NHNCloudIAP.xcframework` to **Do Not Embed** (it is a static framework).
-5. Add the following to the same section:
-    * `StoreKit.framework`, `SystemConfiguration.framework`, `Security.framework`, `CoreTelephony.framework`
-    * `libsqlite3.tbd`
-6. Add `-ObjC` to "Other Linker Flags" in your target's Build Settings.
+4. In your target's "Frameworks, Libraries, and Embedded Content" section, set `NHNCloudIAP.xcframework` to **Embed & Sign** (it is a dynamic framework).
+    * If it is not embedded, the app terminates at launch with `Library not loaded: @rpath/NHNCloudIAP.framework/NHNCloudIAP`.
 
 ### Add Capabilities
 1. In your Xcode project, navigate to the "Signing & Capabilities" tab.
