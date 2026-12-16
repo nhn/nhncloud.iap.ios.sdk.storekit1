@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "NHNCloudIAP",
-            url: "https://github.com/nhn/nhncloud.iap.ios.sdk.storekit1/releases/download/1.11.1/NHNCloudIAP-1.11.1.zip",
-            checksum: "1be7dfef4726125a2a51ee5aa826df2c0749734101acc3efe51ce877d914ac88"
+            url: "https://github.com/nhn/nhncloud.iap.ios.sdk.storekit1/releases/download/1.11.2/NHNCloudIAP-1.11.2.zip",
+            checksum: "35530fdcebe42856150fe09f6b58dd7f16f3a670e09b44ca0882414e9947ef23"
         ),
     ]
 )
